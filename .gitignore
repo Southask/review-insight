@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 模型训练产物
+outputs/bert_checkpoints/
+outputs/bert_model/
+
+# 前端
+fronted/node_modules/
+fronted/.next/
+fronted/.env.local
+fronted/tsconfig.tsbuildinfo
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
